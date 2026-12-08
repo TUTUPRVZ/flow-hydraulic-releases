@@ -2,10 +2,10 @@
   "channel": "beta",
   "product_id": "flow-hydraulic",
   "release_channel": "stable",
-  "version": "1.1.4",
-  "url": "https://github.com/TUTUPRVZ/flow-hydraulic-releases/releases/download/v1.1.4/FlowHydraulicSetup-1.1.4.exe",
-  "sha256": "82f1e4d0154e1c0c0aa703043cc2bcbefabb41a1523243cc03a01f2ee903bebc",
-  "notes_url": "https://github.com/TUTUPRVZ/flow-hydraulic-releases/releases/tag/v1.1.4",
+  "version": "1.1.5",
+  "url": "https://github.com/TUTUPRVZ/flow-hydraulic-releases/releases/download/v1.1.5/FlowHydraulicSetup-1.1.5.exe",
+  "sha256": "8fab3f2a311f8b442a703a6749532bbadaf126b3add8ca71c56ab88f2ae81b05",
+  "notes_url": "https://github.com/TUTUPRVZ/flow-hydraulic-releases/releases/tag/v1.1.5",
   "mandatory": false,
-  "published_at": "2026-11-27"
+  "published_at": "2026-12-08"
 }
